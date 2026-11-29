@@ -1,0 +1,30 @@
+{
+  "name": "@sloptrap/angular",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SlopTrap Angular SDK \u2014 SSR-safe SlopTrap rules panel, badges, and attribution integration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FableStream/sloptrap-sdk-angular.git"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@sloptrap/sdk": "^2.0.0"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=17.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
